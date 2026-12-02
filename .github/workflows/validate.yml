@@ -1,0 +1,25 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Ensure ffmpeg/ffprobe installed
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+      - name: Validate super-edit structure, probe-source, companions, presets, and recommender
+        run: |
+          node scripts/sync.mjs --validate
+          node scripts/probe-source.mjs --self-test
+          node scripts/recommend.mjs --self-test

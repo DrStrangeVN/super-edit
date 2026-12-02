@@ -1,0 +1,10 @@
+{
+  "name": "@orkas/video-studio-skills",
+  "version": "2026.11.27",
+  "private": false,
+  "files": [
+    "*/SKILL.md",
+    "*/references/**",
+    "*/scripts/**"
+  ]
+}

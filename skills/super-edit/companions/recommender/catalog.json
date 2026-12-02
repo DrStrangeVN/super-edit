@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "presets": {
+    "talking-head-crisp": {
+      "name": "Talking Head Crisp (YT / Course)",
+      "formatDefault": "16:9",
+      "lufsTarget": -14,
+      "file": "companions/edit-presets/talking-head-crisp.md",
+      "styleNote": "0.15s auto-editor silence margin, subtle 108% jump-cut punch-in, -14 LUFS voice, crisp Be Vietnam Pro / Inter lower-third."
+    },
+    "viral-shorts-hormozi": {
+      "name": "Viral Shorts Hormozi (9:16)",
+      "formatDefault": "9:16",
+      "lufsTarget": -14,
+      "file": "companions/edit-presets/viral-shorts-hormozi.md",
+      "styleNote": "1080x1920 safe zone MarginV>=280, 0.08s tight cut, 1.5s hook, active-word Vietnamese .ass karaoke captions."
+    },
+    "podcast-multicam": {
+      "name": "Podcast & Long-Form Multicam",
+      "formatDefault": "16:9+9:16",
+      "lufsTarget": -16,
+      "file": "companions/edit-presets/podcast-multicam.md",
+      "styleNote": "WhisperX speaker diarization, chapter markers, -16 LUFS stereo master + automated vertical 9:16 highlight clips."
+    },
+    "screen-demo-studio": {
+      "name": "Screen Demo Studio (Tahoe Inset)",
+      "formatDefault": "16:9",
+      "lufsTarget": -14,
+      "file": "companions/edit-presets/screen-demo-studio.md",
+      "styleNote": "88% rounded screen card on calm #0E1117 backdrop, cursor zoompan focus, dead-wait speed-up & crisp voiceover."
+    },
+    "event-recap-montage": {
+      "name": "Event & Travel Recap Montage",
+      "formatDefault": "16:9/9:16",
+      "lufsTarget": -14,
+      "file": "companions/edit-presets/event-recap-montage.md",
+      "styleNote": "PySceneDetect split, unified fps/color Rec.709 LUT, beat-grid montage cuts, sidechain BGM ducking."
+    },
+    "ecommerce-ugc-cut": {
+      "name": "Ecommerce & TikTok Shop UGC",
+      "formatDefault": "9:16",
+      "lufsTarget": -14,
+      "file": "companions/edit-presets/ecommerce-ugc-cut.md",
+      "styleNote": "3s problem-hook lead, 1.5-2.2s visual reset rhythm, MarginV=300 clearing product pill, natural skin color."
+    },
+    "clean-doc-explainer": {
+      "name": "Clean Doc & Essay Explainer",
+      "formatDefault": "16:9",
+      "lufsTarget": -16,
+      "file": "companions/edit-presets/clean-doc-explainer.md",
+      "styleNote": "Measured 0.25s beat margin, subtle J/L-cuts, gentle Ken Burns on stills, restrained editorial title cards."
+    }
+  },
+  "archetypes": [
+    {
+      "id": "talking-head-jumpcut-polish",
+      "title": "Talking-Head Jump-Cut & Mistake Removal",
+      "primaryPreset": "talking-head-crisp",
+      "platforms": ["youtube", "web", "course", "auto"],
+      "keywords": [
+        "talking head",
+        "jumpcut",
+        "jump cut",
+        "cat khoang lang",
+        "khoang lang",
+        "bo khoang lang",
+        "remove silence",
+        "cut silence",
+        "noi chuyen",
+        "quay noi chuyen",
+        "am u",
+        "cut mistakes",
+        "noi lap",
+        "youtuber",
+        "course"
+      ],
+      "templateRefs": [
+        "companions/source-profiler/SKILL.md",
+        "companions/edit-presets/talking-head-crisp.md"
+      ],
+      "engineRefs": [
+        "engines/herk-edit-kit/skills/cut-silences/SKILL.md",
+        "engines/herk-edit-kit/skills/cut-mistakes/SKILL.md",
+        "engines/auto-editor/skills/auto-editor/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "auto-editor <source> --edit audio:threshold=-34dB --margin 0.15s -o edited/cut.mp4",
+        "ffmpeg-normalize edited/cut.mp4 -nt ebu -t -14 -tp -1 -c:a aac -b:a 192k -o edited/master.mp4"
+      ],
+      "rules": [
+        "Keep --margin 0.15s to preserve natural consonants.",
+        "Normalize voiceover to -14 LUFS before adding BGM or captions."
+      ]
+    },
+    {
+      "id": "viral-shorts-captions",
+      "title": "Short-Form Vertical Edit + Active Captions (TikTok/Reels/Shorts)",
+      "primaryPreset": "viral-shorts-hormozi",
+      "platforms": ["tiktok", "reels", "shorts", "auto"],
+      "keywords": [
+        "tiktok",
+        "reels",
+        "shorts",
+        "doc",
+        "9:16",
+        "vertical",
+        "viral",
+        "hormozi",
+        "phu de tiktok",
+        "active caption",
+        "karaoke",
+        "hook"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/viral-shorts-hormozi.md",
+        "companions/caption-sub-dub/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/herk-edit-kit/skills/short-form-edit/SKILL.md",
+        "engines/cutcli-cookbook/cookbook/tiktok-style.md",
+        "engines/orkas-videostudio/skills/video-craft/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "auto-editor <source> --edit audio:threshold=-32dB --margin 0.08s -o edited/tight.mp4",
+        "whisper-cli -m ggml-large-v3-turbo.bin -l auto -osrt -of edited/sub edited/a16.wav && burn Vietnamese .ass (MarginV=300)"
+      ],
+      "rules": [
+        "Keep captions above MarginV >= 280 on 1080x1920 canvas.",
+        "Use Be Vietnam Pro / Inter / SF Pro Display UTF-8 encoding for Vietnamese tone marks."
+      ]
+    },
+    {
+      "id": "longform-to-shorts-repurpose",
+      "title": "Long-Form 16:9 to Multiple Viral Vertical Shorts",
+      "primaryPreset": "viral-shorts-hormozi",
+      "platforms": ["tiktok", "reels", "shorts", "youtube", "auto"],
+      "keywords": [
+        "repurpose",
+        "highlight",
+        "long form",
+        "video dai",
+        "tach clip",
+        "tach thanh nhieu clip",
+        "tach clip ngan",
+        "cat thanh shorts",
+        "cat clip ngan",
+        "livestream",
+        "webinar",
+        "openshorts",
+        "kinocut",
+        "funclip"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/viral-shorts-hormozi.md",
+        "companions/edit-presets/podcast-multicam.md"
+      ],
+      "engineRefs": [
+        "engines/openshorts/SKILL.md",
+        "engines/kinocut/REPURPOSE_SKILL.md",
+        "engines/fcp-mcp-server/fcpxml-skills/transcript-edit/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Transcribe & score high-retention 25-55s segments (openshorts / kinocut / FunClip)",
+        "Center/face-track crop 9:16 + ffmpeg-normalize -14 LUFS + Vietnamese .ass captions"
+      ],
+      "rules": [
+        "Every extracted clip must stand alone with a hook in the first 1.5s.",
+        "Never crop off speaker eyes or clipped dialogue boundaries."
+      ]
+    },
+    {
+      "id": "podcast-multicam-edit",
+      "title": "Podcast / Interview Mastering & Diarized Edit",
+      "primaryPreset": "podcast-multicam",
+      "platforms": ["podcast", "youtube", "auto"],
+      "keywords": [
+        "podcast",
+        "interview",
+        "phong van",
+        "multicam",
+        "diarize",
+        "nhieu mic",
+        "talkshow",
+        "hoi thoai"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/podcast-multicam.md",
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/openshorts/SKILL.md",
+        "engines/fcp-mcp-server/fcpxml-skills/transcript-edit/SKILL.md",
+        "engines/video-editor-skills/skills/voice-and-audio/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "ffmpeg-normalize <source> -nt ebu -t -16 -tp -1.5 -c:a aac -b:a 192k -o edited/podcast_master.mp4",
+        "Extract 16kHz WAV -> WhisperX diarization -> export YouTube chapters + 9:16 highlight clips"
+      ],
+      "rules": [
+        "Target -16 LUFS stereo (-19 LUFS mono) for comfortable long-form listening.",
+        "Preserve natural conversational reaction pauses (--margin 0.28s)."
+      ]
+    },
+    {
+      "id": "screen-recording-polish",
+      "title": "Screen Recording & SaaS App Demo Studio Polish",
+      "primaryPreset": "screen-demo-studio",
+      "platforms": ["youtube", "web", "tiktok", "auto"],
+      "keywords": [
+        "screen recording",
+        "quay man hinh",
+        "demo app",
+        "saas",
+        "tutorial",
+        "huong dan",
+        "cursor",
+        "zoom",
+        "openscreen",
+        "cap",
+        "terminal",
+        "bug"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/screen-demo-studio.md",
+        "companions/screen-polish-templates/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/cutcli-cookbook/cookbook/index.md",
+        "engines/herk-edit-kit/MOTION_PHILOSOPHY.md",
+        "engines/ffmpeg-skill/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "auto-editor <source> --edit audio:threshold=-36dB --margin 0.2s -o edited/screen_paced.mp4",
+        "Composite 88% rounded Tahoe inset frame + shadow + region zoompan + -14 LUFS voiceover"
+      ],
+      "rules": [
+        "Use lanczos scaling to keep UI/code typography razor sharp.",
+        "Compress long loading/build gaps at 2.5x-4x instead of hard jarring cuts."
+      ]
+    },
+    {
+      "id": "event-broll-montage",
+      "title": "Multi-Clip B-Roll / Event / Travel Beat Montage",
+      "primaryPreset": "event-recap-montage",
+      "platforms": ["youtube", "tiktok", "reels", "auto"],
+      "keywords": [
+        "montage",
+        "recap",
+        "broll",
+        "b-roll",
+        "su kien",
+        "event",
+        "du lich",
+        "travel",
+        "vlog",
+        "ghep nhieu clip",
+        "nhieu clip b-roll",
+        "ghep clip",
+        "theo nhac",
+        "beat",
+        "scenedetect"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/event-recap-montage.md",
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/video-editor-skills/skills/broll/SKILL.md",
+        "engines/video-editor-skills/skills/music-and-sound/SKILL.md",
+        "engines/video-editor-skills/skills/vlog-pacing/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <folder-of-clips> --json",
+        "scenedetect detect-content -t 27 split-video -> conform all clips to uniform fps/resolution/Rec.709",
+        "Assemble beat-grid montage + BGM sidechain ducking + -14 LUFS final"
+      ],
+      "rules": [
+        "Normalize HDR/Log color space across mixed camera clips before stitching.",
+        "Trim first/last shake frames on handheld phone B-roll."
+      ]
+    },
+    {
+      "id": "ecommerce-ugc-ad-cut",
+      "title": "Ecommerce Product / Shopee / TikTok Shop UGC Ad Cut",
+      "primaryPreset": "ecommerce-ugc-cut",
+      "platforms": ["tiktok", "reels", "shorts", "auto"],
+      "keywords": [
+        "ecommerce",
+        "san pham",
+        "ban hang",
+        "shopee",
+        "tiktok shop",
+        "ugc",
+        "review",
+        "unboxing",
+        "ads",
+        "quang cao",
+        "promo"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/ecommerce-ugc-cut.md",
+        "companions/caption-sub-dub/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/cutcli-cookbook/cookbook/product-promo.md",
+        "engines/fablecut/skills/remake-reel/SKILL.md",
+        "engines/seecut/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "auto-editor <source> --edit audio:threshold=-30dB --margin 0.06s -o edited/ugc_tight.mp4",
+        "Place 1.5s visual proof hook + product spec card + Vietnamese captions at MarginV=300"
+      ],
+      "rules": [
+        "Keep bottom 340px uncluttered for Shopee Video / TikTok Shop CTA widget.",
+        "Maintain accurate skin and product color rendition."
+      ]
+    },
+    {
+      "id": "clean-documentary-essay",
+      "title": "Documentary / Case Study / Editorial Essay Edit",
+      "primaryPreset": "clean-doc-explainer",
+      "platforms": ["youtube", "web", "auto"],
+      "keywords": [
+        "documentary",
+        "phim tai lieu",
+        "case study",
+        "essay",
+        "ke chuyen",
+        "storytelling",
+        "ken burns",
+        "explain",
+        "seecut"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/clean-doc-explainer.md",
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/seecut/SKILL.md",
+        "engines/orkas-videostudio/skills/stage-assemble/SKILL.md",
+        "engines/herk-edit-kit/skills/video-storytelling/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Build narrative shotbook + J/L-cut dialogue + 2-4% Ken Burns drift on archival stills",
+        "Conform -16 LUFS master + clean typographic lower-thirds"
+      ],
+      "rules": [
+        "Preserve rhetorical pauses (--margin 0.25s) and continuous ambient bed across cuts.",
+        "Pre-scale still images >= 2x target resolution before FFmpeg zoompan."
+      ]
+    },
+    {
+      "id": "vietnamese-subtitles-karaoke",
+      "title": "Auto Speech-to-Text, Vietnamese Subtitles & Burn-In .ass",
+      "primaryPreset": "talking-head-crisp",
+      "platforms": ["youtube", "tiktok", "reels", "shorts", "auto"],
+      "keywords": [
+        "phu de",
+        "sub",
+        "subtitle",
+        "caption",
+        "captions",
+        "srt",
+        "ass",
+        "transcribe",
+        "whisper",
+        "vietsub",
+        "t-sub",
+        "dich phu de"
+      ],
+      "templateRefs": [
+        "companions/caption-sub-dub/SKILL.md",
+        "companions/edit-presets/viral-shorts-hormozi.md"
+      ],
+      "engineRefs": [
+        "engines/video-editor-skills/skills/captions/SKILL.md",
+        "engines/auto-editor/skills/auto-editor-transcribe/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "ffmpeg -y -i <source> -ar 16000 -ac 1 -c:a pcm_s16le edited/a16.wav",
+        "whisper-cli -m ~/.cache/whisper/ggml-large-v3-turbo.bin -l auto -osrt -of edited/sub edited/a16.wav",
+        "Format Vietnamese UTF-8 .ass style (Be Vietnam Pro / Inter) -> burn-in or hand to T-Sub"
+      ],
+      "rules": [
+        "Verify Vietnamese tone marks render cleanly with system font before full render.",
+        "Limit vertical short subtitles to 2-4 words per event."
+      ]
+    },
+    {
+      "id": "ai-dubbing-translation",
+      "title": "Video Translation, Proofread Subtitles & AI Voice Dubbing",
+      "primaryPreset": "talking-head-crisp",
+      "platforms": ["youtube", "web", "auto"],
+      "keywords": [
+        "dubbing",
+        "long tieng",
+        "thuyet minh",
+        "translate",
+        "dich video",
+        "videolingo",
+        "pyvideotrans",
+        "bilingual",
+        "song ngu"
+      ],
+      "templateRefs": [
+        "companions/caption-sub-dub/SKILL.md",
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/video-editor-skills/skills/captions/SKILL.md",
+        "engines/ffmpeg-skill/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "Separate vocals from music/SFX via demucs --two-stems=vocals",
+        "Transcribe & context-translate sentences (VideoLingo / pyvideotrans / VideoCaptioner)",
+        "Stretch/sync dubbed TTS to dialogue slot & mix at -14 LUFS over preserved BGM/SFX stem"
+      ],
+      "rules": [
+        "Never nuke background ambience/music — preserve no_vocals stem from demucs.",
+        "Cap dub speed stretch between 0.9x and 1.25x so voices stay natural."
+      ]
+    },
+    {
+      "id": "audio-mastering-denoise",
+      "title": "Voice Denoise, Stem Separation, Sidechain Ducking & LUFS Master",
+      "primaryPreset": "podcast-multicam",
+      "platforms": ["podcast", "youtube", "auto"],
+      "keywords": [
+        "audio",
+        "am thanh",
+        "loc on",
+        "denoise",
+        "loudness",
+        "lufs",
+        "ducking",
+        "bgm",
+        "nhac nen",
+        "demucs",
+        "deepfilternet",
+        "tach nhac",
+        "t-sound",
+        "t-mix"
+      ],
+      "templateRefs": [
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/video-editor-skills/skills/voice-and-audio/SKILL.md",
+        "engines/video-editor-skills/skills/music-and-sound/SKILL.md",
+        "engines/ffmpeg-skill/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Clean noise (DeepFilterNet or highpass=f=80,afftdn=nf=-25) / separate stems with demucs",
+        "ffmpeg-normalize <source> -nt ebu -t -14 -tp -1 -o edited/audio_master.mp4 (+ sidechaincompress BGM)"
+      ],
+      "rules": [
+        "Check meanVolumeDb and maxVolumeDb first to avoid clipping before normalizing.",
+        "Sidechain duck BGM during spoken phrases (-14 to -18 dB reduction)."
+      ]
+    },
+    {
+      "id": "color-grade-log-hdr",
+      "title": "Color Grading, Apple Log / S-Log3 LUT & HDR-to-SDR Tonemap",
+      "primaryPreset": "event-recap-montage",
+      "platforms": ["youtube", "web", "auto"],
+      "keywords": [
+        "color",
+        "chinh mau",
+        "grade",
+        "grading",
+        "lut",
+        "cube",
+        "apple log",
+        "slog",
+        "log",
+        "hdr",
+        "hlg",
+        "rec709",
+        "chay sang"
+      ],
+      "templateRefs": [
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/ffmpeg-skill/SKILL.md",
+        "engines/video-editor-skills/skills/edit-video/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json (check colorTransfer, colorPrimaries, isHdrOrLog)",
+        "Apply lut3d=.cube OR zscale=t=linear:npl=100,tonemap=hable -> bt709 yuv420p",
+        "Hardware encode with h264_videotoolbox -q:v 74 and verify single frame PNG"
+      ],
+      "rules": [
+        "Always check HDR/Log metadata via ffprobe before stacking filters or scaling.",
+        "Export final deliverables in bt709 yuv420p for consistent cross-browser playback."
+      ]
+    },
+    {
+      "id": "capcut-jianying-draft",
+      "title": "Generate Editable CapCut / JianYing Draft Project",
+      "primaryPreset": "viral-shorts-hormozi",
+      "platforms": ["tiktok", "youtube", "reels", "auto"],
+      "keywords": [
+        "capcut",
+        "jianying",
+        "draft",
+        "xuat draft",
+        "pyjianyingdraft",
+        "vectcutapi",
+        "t-capcut",
+        "cutcli",
+        "timeline json"
+      ],
+      "templateRefs": [
+        "companions/capcut-nle-interchange/SKILL.md",
+        "companions/edit-presets/viral-shorts-hormozi.md"
+      ],
+      "engineRefs": [
+        "engines/seecut/SKILL.md",
+        "engines/cutcli-cookbook/cookbook/index.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Cut raw silences / detect scenes and generate Whisper .srt timestamps",
+        "Build multi-track draft_content.json (pyJianYingDraft / VectCutAPI / SeeCut jianying_layers) and open in T-CapCut"
+      ],
+      "rules": [
+        "Keep media paths absolute and normalized; separate voice, B-roll, SFX, and caption tracks cleanly.",
+        "Never corrupt existing user CapCut drafts — write to a fresh draft folder."
+      ]
+    },
+    {
+      "id": "nle-fcpxml-resolve-export",
+      "title": "Final Cut Pro FCPXML / DaVinci Resolve / Premiere / OTIO Export",
+      "primaryPreset": "clean-doc-explainer",
+      "platforms": ["youtube", "web", "auto"],
+      "keywords": [
+        "fcpxml",
+        "final cut",
+        "davinci",
+        "resolve",
+        "premiere",
+        "edl",
+        "otio",
+        "opentimelineio",
+        "nle",
+        "xml"
+      ],
+      "templateRefs": [
+        "companions/capcut-nle-interchange/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/fcp-mcp-server/INDEX.md",
+        "engines/video-editor-skills/skills/resolve-scripting/SKILL.md",
+        "engines/auto-editor/skills/auto-editor-export/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "auto-editor <source> --export resolve|premiere|final-cut-pro -o edited/timeline",
+        "Optionally refine / QC timeline via fcp-mcp-server or DaVinci Resolve Python script"
+      ],
+      "rules": [
+        "Match timeline timebase strictly to source fps before generating FCPXML/Resolve XML.",
+        "Preserve source timecode and reel names when round-tripping."
+      ]
+    },
+    {
+      "id": "lossless-trim-compress-format",
+      "title": "Fast Lossless Trim, Codec Shrink & Platform Format Export",
+      "primaryPreset": "talking-head-crisp",
+      "platforms": ["web", "youtube", "auto"],
+      "keywords": [
+        "nen",
+        "compress",
+        "giam dung luong",
+        "halfsize",
+        "lossless",
+        "trim",
+        "cat doan",
+        "convert",
+        "mov to mp4",
+        "hevc",
+        "videotoolbox",
+        "export"
+      ],
+      "templateRefs": [
+        "companions/audio-color-mastering/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/ffmpeg-skill/SKILL.md",
+        "engines/editor-pro-max/skills/ffmpeg/SKILL.md",
+        "engines/video-editor-skills/skills/youtube-export/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Keyframe lossless trim (-c copy) OR shrink with hevc_videotoolbox / libx264 + -movflags +faststart"
+      ],
+      "rules": [
+        "Never re-encode when simple container remux or keyframe-aligned cut suffices.",
+        "Verify -pix_fmt yuv420p and +faststart moov atom on all web/mobile MP4 deliveries."
+      ]
+    },
+    {
+      "id": "motion-overlay-remake-reel",
+      "title": "Motion Overlays, Beat Cards & Reference Reel Remake on Footage",
+      "primaryPreset": "viral-shorts-hormozi",
+      "platforms": ["tiktok", "reels", "shorts", "youtube", "auto"],
+      "keywords": [
+        "overlay",
+        "motion",
+        "remake",
+        "fablecut",
+        "cassette",
+        "lower third",
+        "title card",
+        "hieu ung",
+        "graphic",
+        "chuyen canh",
+        "transition"
+      ],
+      "templateRefs": [
+        "companions/edit-presets/viral-shorts-hormozi.md",
+        "companions/screen-polish-templates/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/fablecut/skills/remake-reel/SKILL.md",
+        "engines/video-editor-skills/skills/motion-overlays/SKILL.md",
+        "engines/oh-my-cassette/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Plan cut beats -> compose clean lower-third/callouts (FableCut / cutcli-cookbook / HyperFrames alpha overlay)",
+        "Composite overlays onto edited source + -14 LUFS loudness"
+      ],
+      "rules": [
+        "Limit overlays to purposeful visual emphasis — zero full-screen neon distraction.",
+        "Use FableCut / cutcli-cookbook JSON timing templates tied directly to transcript words."
+      ]
+    },
+    {
+      "id": "rough-cut-director-review",
+      "title": "Overnight Rough-Cut Assembly & Automated QC Review",
+      "primaryPreset": "clean-doc-explainer",
+      "platforms": ["youtube", "web", "auto"],
+      "keywords": [
+        "rough cut",
+        "take-one",
+        "take one",
+        "review",
+        "qc",
+        "chat luong",
+        "assemble",
+        "tu dong dung",
+        "ban nhap"
+      ],
+      "templateRefs": [
+        "companions/source-profiler/SKILL.md",
+        "companions/edit-presets/clean-doc-explainer.md"
+      ],
+      "engineRefs": [
+        "engines/take-one/SKILL.md",
+        "engines/video-editor-skills/skills/rough-cut/SKILL.md",
+        "engines/orkas-videostudio/skills/composition-design-review/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "super-edit-probe <source> --json",
+        "Extract transcript + beat sheet -> assemble rough cut (take-one / rough-cut)",
+        "Inspect key frames via contact sheet + verify audio loudness & aspect ratio before final export"
+      ],
+      "rules": [
+        "Never skip frame visual check after filtergraph edits.",
+        "Report exact probe vs output duration & LUFS measurements."
+      ]
+    },
+    {
+      "id": "hybrid-super-video-source-mix",
+      "title": "Hybrid Edit: Raw Footage + Generative B-Roll / Remotion Graphics",
+      "primaryPreset": "screen-demo-studio",
+      "platforms": ["youtube", "web", "tiktok", "auto"],
+      "keywords": [
+        "hybrid",
+        "super-video",
+        "remotion",
+        "hyperframes",
+        "veo",
+        "broll ai",
+        "ket hop",
+        "motion graphics",
+        "intro"
+      ],
+      "templateRefs": [
+        "companions/screen-polish-templates/SKILL.md",
+        "companions/edit-presets/screen-demo-studio.md"
+      ],
+      "engineRefs": [
+        "engines/orkas-videostudio/skills/video-studio/SKILL.md",
+        "engines/herk-edit-kit/skills/hyperframes-video-beats/SKILL.md",
+        "engines/fablecut/skills/motion-graphics/SKILL.md"
+      ],
+      "pipelineSteps": [
+        "Clean & master real footage in super-edit first (trim, loudnorm, LUT)",
+        "Generate missing B-roll / animated HUD callout layers in super-video",
+        "Composite & master final audio mix via ffmpeg or T-CapCut"
+      ],
+      "rules": [
+        "Real footage tempo and color grade set the visual anchor for any generated inserts.",
+        "Keep animated HTML/Remotion overlays sparse and aligned to transcript beats."
+      ]
+    }
+  ]
+}

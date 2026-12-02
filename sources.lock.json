@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02T10:19:24.659Z",
+  "engines": {
+    "auto-editor": {
+      "type": "git",
+      "repo": "https://github.com/WyattBlue/auto-editor.git",
+      "license": "Unlicense",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "ed80cb2738e15eee751d931b5f63e0cc99707dcf",
+      "commitDate": "2026-11-30T18:28:26-05:00",
+      "fileCount": 6
+    },
+    "cutcli-cookbook": {
+      "type": "git",
+      "repo": "https://github.com/xuliang2024/cutcli-cookbook.git",
+      "license": "MIT",
+      "entrySkill": "cookbook/index.md",
+      "branch": "main",
+      "sha": "d95632886cd34d01a77aef7199ed68536aa0640c",
+      "commitDate": "2026-05-26T08:33:16+08:00",
+      "fileCount": 14
+    },
+    "editor-pro-max": {
+      "type": "git",
+      "repo": "https://github.com/Hainrixz/editor-pro-max.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "ceec8084f651f4b5b7a8b3b302dd6d0da1cd0a2d",
+      "commitDate": "2026-10-25T01:03:10-05:00",
+      "fileCount": 79
+    },
+    "fablecut": {
+      "type": "git",
+      "repo": "https://github.com/ronak-create/FableCut.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "2c5365485ae3f09707536937e23b8bfe4907b3cc",
+      "commitDate": "2026-12-01T23:47:29+05:30",
+      "fileCount": 5
+    },
+    "fcp-mcp-server": {
+      "type": "git",
+      "repo": "https://github.com/DareDev256/fcp-mcp-server.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "91669b76563e4df7af6b3187465853a8aaf6bde0",
+      "commitDate": "2026-11-27T09:08:44-05:00",
+      "fileCount": 8
+    },
+    "ffmpeg-skill": {
+      "type": "git",
+      "repo": "https://github.com/kajisho5/ffmpeg-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "e710a9a822c13cba25374fc2529f2322eeab501b",
+      "commitDate": "2026-12-01T18:56:01Z",
+      "fileCount": 12
+    },
+    "herk-edit-kit": {
+      "type": "git",
+      "repo": "https://github.com/nateherkai/herk-edit-kit.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "10511e5af86fc47756ea89803b397422e2d89284",
+      "commitDate": "2026-10-14T07:51:10-05:00",
+      "fileCount": 122
+    },
+    "kinocut": {
+      "type": "git",
+      "repo": "https://github.com/KyaniteLabs/kinocut.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "c890db7f5f39430acfcf14ae8cf1f9e51da56351",
+      "commitDate": "2026-11-24T22:44:10-08:00",
+      "fileCount": 11
+    },
+    "oh-my-cassette": {
+      "type": "git",
+      "repo": "https://github.com/Cassette-Editor/oh-my-cassette.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "8c04b7f0e4644100b0c722ee25254704ae9f880c",
+      "commitDate": "2026-11-25T18:34:33-07:00",
+      "fileCount": 1
+    },
+    "openshorts": {
+      "type": "git",
+      "repo": "https://github.com/mutonby/openshorts.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "670216fd206225a2e1c2acc7d4d93d09cfabfdac",
+      "commitDate": "2026-12-02T10:43:46+01:00",
+      "fileCount": 4
+    },
+    "orkas-videostudio": {
+      "type": "git",
+      "repo": "https://github.com/Orkas-AI/Orkas-VideoStudio.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "83d82a45e1fac9ee141b75bdd64ccaebb2e31e4e",
+      "commitDate": "2026-11-28T18:05:06+08:00",
+      "fileCount": 62
+    },
+    "seecut": {
+      "type": "git",
+      "repo": "https://github.com/YeJe-cpu/SeeCut.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "b05d7ed27404a064060e0d370402f562b0c0c02e",
+      "commitDate": "2026-10-30T17:46:33+08:00",
+      "fileCount": 32
+    },
+    "take-one": {
+      "type": "git",
+      "repo": "https://github.com/talsiach/take-one.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "38eb9030c88d14c12360889cd8317f8ffb81e9ab",
+      "commitDate": "2026-11-24T10:31:25+02:00",
+      "fileCount": 99
+    },
+    "video-editor-skills": {
+      "type": "git",
+      "repo": "https://github.com/appariciojunior/video-editor-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "6709678d7d5b169149e13480428e12b0f09a47f0",
+      "commitDate": "2026-10-23T08:50:54+01:00",
+      "fileCount": 15
+    }
+  },
+  "trackedRuntimes": {
+    "AI-Youtube-Shorts-Generator": {
+      "repo": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator.git",
+      "branch": "main",
+      "role": "Long-form 16:9 highlight scoring & face-tracked 9:16 crop pipeline",
+      "sha": "50cff1a3c91a7fa8d28e8f443945e41ae2fdff0e"
+    },
+    "Cap": {
+      "repo": "https://github.com/CapSoftware/Cap.git",
+      "branch": "main",
+      "role": "Open-source studio screen recorder & instant share/edit architecture",
+      "sha": "a3f8a0e40a29157f001804913c5fe759d6824c44"
+    },
+    "DeepFilterNet": {
+      "repo": "https://github.com/Rikorose/DeepFilterNet.git",
+      "branch": "main",
+      "role": "Real-time neural speech denoise & room-reverb removal",
+      "sha": "7b14b895fe7fc42cab72b4a4c1e49c982bd6404b"
+    },
+    "FunClip": {
+      "repo": "https://github.com/modelscope/FunClip.git",
+      "branch": "main",
+      "role": "ASR transcript-based clip extraction & highlight cutting",
+      "sha": "afa40d0a7e6545aa6d9b052eda0a9a17a1f75828"
+    },
+    "OpenTimelineIO": {
+      "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
+      "branch": "main",
+      "role": "Interchange adapter for Premiere XML, FCPXML, Resolve & EDL timelines",
+      "sha": "363d71e8a98626df89dc2762c3768666dc3f7c2f"
+    },
+    "PySceneDetect": {
+      "repo": "https://github.com/Breakthrough/PySceneDetect.git",
+      "branch": "main",
+      "role": "Content-aware shot boundary detection & multi-clip scene splitting",
+      "sha": "ef237135a10d0a9573094f218176ff5a792611b8"
+    },
+    "VectCutAPI": {
+      "repo": "https://github.com/sun-guannan/VectCutAPI.git",
+      "branch": "main",
+      "role": "HTTP/MCP API for generating multi-track CapCut / JianYing projects",
+      "sha": "32f5c801538cd92336254606385fb5ea3f5c1c97"
+    },
+    "VideoCaptioner": {
+      "repo": "https://github.com/WEIFENG2333/VideoCaptioner.git",
+      "branch": "master",
+      "role": "LLM subtitle segmentation, proofreading, binaural alignment & .ass styling",
+      "sha": "95842ecb5618c0b6a548a336bdfb0eb859bdb501"
+    },
+    "VideoLingo": {
+      "repo": "https://github.com/Huanshere/VideoLingo.git",
+      "branch": "main",
+      "role": "WhisperX word-level subtitles, Netflix splitting & multi-language AI dubbing",
+      "sha": "d2d5a046d97526ae4950294cc5663ad520b22f52"
+    },
+    "demucs": {
+      "repo": "https://github.com/facebookresearch/demucs.git",
+      "branch": "main",
+      "role": "4-stem vocal / drum / bass / other separation before remix or ducking",
+      "sha": "e976d93ecc3865e5757426930257e200846a520a"
+    },
+    "editly": {
+      "repo": "https://github.com/mifi/editly.git",
+      "branch": "master",
+      "role": "Declarative JSON non-linear montage & crossfade transition assembly",
+      "sha": "dc46674052eacd15ef6e0f563a58eb378b3804ad"
+    },
+    "ffmpeg-normalize": {
+      "repo": "https://github.com/slhck/ffmpeg-normalize.git",
+      "branch": "master",
+      "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
+      "sha": "f8e79fae0734279d773dd99fd75dd88e71a3fa27"
+    },
+    "halfsize": {
+      "repo": "https://github.com/YKLovePython/halfsize.git",
+      "branch": "main",
+      "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
+      "sha": "166d3039b6a47172a1995ef01ab73f2a4ec41696"
+    },
+    "lossless-cut": {
+      "repo": "https://github.com/mifi/lossless-cut.git",
+      "branch": "master",
+      "role": "Zero-reencode keyframe trim, merge & stream extraction patterns",
+      "sha": "a30b05393768002f52a14b02fa8da374471c25a0"
+    },
+    "openscreen": {
+      "repo": "https://github.com/siddharthvaddem/openscreen.git",
+      "branch": "main",
+      "role": "Screen-recording auto-zoom, cursor focus & macOS frame polish",
+      "sha": "ca8104c279da0d4b4481ec992ff103949e22c772"
+    },
+    "pyJianYingDraft": {
+      "repo": "https://github.com/GuanYixuan/pyJianYingDraft.git",
+      "branch": "main",
+      "role": "Programmatic CapCut / JianYing JSON draft builder",
+      "sha": "1e228479dda361e312e85f6037002346cf6dca9a"
+    },
+    "pyvideotrans": {
+      "repo": "https://github.com/jianchang512/pyvideotrans.git",
+      "branch": "main",
+      "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
+      "sha": "5525c451429315bd87f0dcf7626439c9fa38ae17"
+    },
+    "sonic-match-mcp": {
+      "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
+      "branch": "main",
+      "role": "Audio-visual SFX & beat synchronization MCP",
+      "sha": "290c95c14d68dd4f61535eb83effaf25e9ebed02"
+    },
+    "whisperX": {
+      "repo": "https://github.com/m-bain/whisperX.git",
+      "branch": "main",
+      "role": "Forced word-level timestamp alignment & speaker diarization",
+      "sha": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365"
+    }
+  }
+}
