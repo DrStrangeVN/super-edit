@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T10:19:24.659Z",
+  "updatedAt": "2026-12-05T15:22:18.859Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "ed80cb2738e15eee751d931b5f63e0cc99707dcf",
-      "commitDate": "2026-11-30T18:28:26-05:00",
+      "sha": "56adb4f9898819688d714de981185dd28e5709ee",
+      "commitDate": "2026-12-05T01:47:29-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2c5365485ae3f09707536937e23b8bfe4907b3cc",
-      "commitDate": "2026-12-01T23:47:29+05:30",
+      "sha": "26a0c21ab800a5d54c0c6585cea43bbbf4936f22",
+      "commitDate": "2026-12-05T18:50:49+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "91669b76563e4df7af6b3187465853a8aaf6bde0",
-      "commitDate": "2026-11-27T09:08:44-05:00",
+      "sha": "e8cb5b601be4d4b9a3ab5f451cd51c95b7e68a29",
+      "commitDate": "2026-12-04T19:26:18-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -58,9 +58,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "e710a9a822c13cba25374fc2529f2322eeab501b",
-      "commitDate": "2026-12-01T18:56:01Z",
-      "fileCount": 12
+      "sha": "213d61c1f1528e1c801f97fc6bcce846929ac9b3",
+      "commitDate": "2026-12-05T08:04:23Z",
+      "fileCount": 14
     },
     "herk-edit-kit": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "c890db7f5f39430acfcf14ae8cf1f9e51da56351",
-      "commitDate": "2026-11-24T22:44:10-08:00",
+      "sha": "781e37fc012b9f5a4ff84b3501ef01340b3338b9",
+      "commitDate": "2026-12-03T20:22:43Z",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "670216fd206225a2e1c2acc7d4d93d09cfabfdac",
-      "commitDate": "2026-12-02T10:43:46+01:00",
+      "sha": "896a0bf6ab4e3dfaab64c1f1b0533fae9b8dac72",
+      "commitDate": "2026-12-05T13:44:39+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "a3f8a0e40a29157f001804913c5fe759d6824c44"
+      "sha": "bb24ce5e82e64faf1b7b64e48eae2cdaf97515dc"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,19 +166,19 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "afa40d0a7e6545aa6d9b052eda0a9a17a1f75828"
+      "sha": "7c30985741ce6d04e0b2ea468ff67d6162824db3"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
       "branch": "main",
       "role": "Interchange adapter for Premiere XML, FCPXML, Resolve & EDL timelines",
-      "sha": "363d71e8a98626df89dc2762c3768666dc3f7c2f"
+      "sha": "802d79bf2d924c846d37e131fca35e8b2d0b270e"
     },
     "PySceneDetect": {
       "repo": "https://github.com/Breakthrough/PySceneDetect.git",
       "branch": "main",
       "role": "Content-aware shot boundary detection & multi-clip scene splitting",
-      "sha": "ef237135a10d0a9573094f218176ff5a792611b8"
+      "sha": "d072c94564fd78aeb88cdd8e920b2c8963b59622"
     },
     "VectCutAPI": {
       "repo": "https://github.com/sun-guannan/VectCutAPI.git",
@@ -214,13 +214,13 @@
       "repo": "https://github.com/slhck/ffmpeg-normalize.git",
       "branch": "master",
       "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
-      "sha": "f8e79fae0734279d773dd99fd75dd88e71a3fa27"
+      "sha": "62f7ff81dac40b553a04b853cc2a9e1f2343efd6"
     },
     "halfsize": {
       "repo": "https://github.com/YKLovePython/halfsize.git",
       "branch": "main",
       "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
-      "sha": "166d3039b6a47172a1995ef01ab73f2a4ec41696"
+      "sha": "3f8de0f7e95e3d2878adf417eef3cacb559393bf"
     },
     "lossless-cut": {
       "repo": "https://github.com/mifi/lossless-cut.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "5525c451429315bd87f0dcf7626439c9fa38ae17"
+      "sha": "c7a28777210b263de5ceae8bdb0f5bdb8c01deda"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
