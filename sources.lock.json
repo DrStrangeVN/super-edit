@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:04:31.933Z",
+  "updatedAt": "2026-12-06T15:24:51.792Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b676350c71fbd456467b66d2f82513609268a111",
-      "commitDate": "2026-12-05T21:28:22+05:30",
+      "sha": "d68511a6d90553ca4293a3a3bd1bff4f8cc89f13",
+      "commitDate": "2026-12-06T17:44:34+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "896a0bf6ab4e3dfaab64c1f1b0533fae9b8dac72",
-      "commitDate": "2026-12-05T13:44:39+01:00",
+      "sha": "ad33e2891967a7b3814675538e2e251e9a9c6e27",
+      "commitDate": "2026-12-06T15:45:25+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "51da874d21e7a46ae8bc5e285c8f575153023dcb"
+      "sha": "9297050f12b9b95daa51dfcb2bfd81121960e9ba"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "7c30985741ce6d04e0b2ea468ff67d6162824db3"
+      "sha": "8a32db1fcfdb6d0680275a7ec79f266d8ffef1a1"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
