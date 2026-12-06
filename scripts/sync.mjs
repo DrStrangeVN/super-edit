@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { execFileSync } from "node:child_process";
+import crypto from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -120,6 +121,24 @@ function copyFiltered(src, dest, opts = {}, relPrefix = "") {
     const mode = stat.mode & 0o777;
     if (mode & 0o111) fs.chmodSync(dest, mode);
   }
+}
+
+function dirDigest(dir) {
+  if (!fs.existsSync(dir)) return "";
+  const hash = crypto.createHash("sha256");
+  const walk = (cur, rel = "") => {
+    for (const entry of fs.readdirSync(cur, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      if (shouldSkipName(entry.name)) continue;
+      const full = path.join(cur, entry.name);
+      const nextRel = rel ? `${rel}/${entry.name}` : entry.name;
+      if (entry.isDirectory()) walk(full, nextRel);
+      else if (entry.isFile()) {
+        hash.update(nextRel).update("\0").update(fs.readFileSync(full)).update("\0");
+      }
+    }
+  };
+  walk(dir);
+  return hash.digest("hex");
 }
 
 function countFiles(dir) {
@@ -289,16 +308,26 @@ function syncEngine(name, spec, enginesRoot, tmpRoot, existingLockEntry, opts) {
       throw new Error(`Local source missing for "${name}": ${resolved}`);
     }
 
-    fs.rmSync(destDir, { recursive: true, force: true });
-    fs.mkdirSync(destDir, { recursive: true });
+    const stageDir = path.join(tmpRoot, `stage-${name}`);
+    fs.mkdirSync(stageDir, { recursive: true });
     for (const rule of spec.copies) {
       const srcPath = rule.from === "." ? resolved : path.join(resolved, rule.from);
-      const destPath = rule.to === "." ? destDir : path.join(destDir, rule.to);
+      const destPath = rule.to === "." ? stageDir : path.join(stageDir, rule.to);
       copyFiltered(srcPath, destPath, {
         excludeDirs: spec.excludeDirs,
         allowMedia: spec.allowMedia,
       });
     }
+    const prevDigest = hasExisting ? dirDigest(destDir) : "";
+    const nextDigest = dirDigest(stageDir);
+    if (prevDigest && prevDigest === nextDigest && existingLockEntry?.version) {
+      lockEntry.version = existingLockEntry.version;
+      lockEntry.fileCount = countFiles(destDir);
+      return lockEntry;
+    }
+    fs.rmSync(destDir, { recursive: true, force: true });
+    fs.mkdirSync(destDir, { recursive: true });
+    copyFiltered(stageDir, destDir, { allowMedia: true });
     lockEntry.version = `local-${new Date().toISOString().slice(0, 10)}`;
     lockEntry.fileCount = countFiles(destDir);
     return lockEntry;
@@ -611,6 +640,17 @@ function main() {
     const trackedRuntimes = onlyEngine
       ? existingLock.trackedRuntimes || {}
       : syncTrackedRuntimes(manifest.trackedRuntimes);
+
+    const unchanged =
+      !onlyEngine &&
+      Boolean(existingLock.updatedAt) &&
+      fs.existsSync(path.join(ROOT, manifest.watchFile || "UPSTREAM-WATCH.md")) &&
+      JSON.stringify({ engines: sortedEngines, trackedRuntimes }) ===
+        JSON.stringify({ engines: existingLock.engines || {}, trackedRuntimes: existingLock.trackedRuntimes || {} });
+    if (unchanged) {
+      console.log(`All engines & tracked runtimes unchanged; keeping existing ${path.relative(ROOT, lockPath)} and ${manifest.watchFile || "UPSTREAM-WATCH.md"}.`);
+      return;
+    }
 
     const lockPayload = {
       schemaVersion: 1,
