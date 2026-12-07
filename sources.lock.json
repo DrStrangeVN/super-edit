@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:38:01.496Z",
+  "updatedAt": "2026-12-07T18:48:59.664Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "781e37fc012b9f5a4ff84b3501ef01340b3338b9",
-      "commitDate": "2026-12-03T20:22:43Z",
+      "sha": "27f29e112efa49a9c6325d5151082df6194aeae0",
+      "commitDate": "2026-12-07T02:52:08-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "83d82a45e1fac9ee141b75bdd64ccaebb2e31e4e",
-      "commitDate": "2026-11-28T18:05:06+08:00",
+      "sha": "f358b82bb341e01ceb37f02696337eb7f3007e35",
+      "commitDate": "2026-12-08T00:04:43+08:00",
       "fileCount": 62
     },
     "seecut": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "38eb9030c88d14c12360889cd8317f8ffb81e9ab",
-      "commitDate": "2026-11-24T10:31:25+02:00",
+      "sha": "9ddc7e564056b9085d9cc4fdf9a83c613fde677f",
+      "commitDate": "2026-12-07T12:34:58+02:00",
       "fileCount": 99
     },
     "video-editor-skills": {
@@ -148,13 +148,13 @@
       "repo": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator.git",
       "branch": "main",
       "role": "Long-form 16:9 highlight scoring & face-tracked 9:16 crop pipeline",
-      "sha": "50cff1a3c91a7fa8d28e8f443945e41ae2fdff0e"
+      "sha": "8f107d9b84f9d856e3a8c2951d01bc34f7f6ab1b"
     },
     "Cap": {
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "5c6db557052713ef625db7cbed880d266441dae7"
+      "sha": "60c47979bc5b89f15262eef503a048440ab6ab00"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "7790b60843383fd9029c9df85abf6e356928c429"
+      "sha": "2a83e2887a626a42e5f0d4b88e5ab8302da8d19b"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
@@ -220,13 +220,13 @@
       "repo": "https://github.com/YKLovePython/halfsize.git",
       "branch": "main",
       "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
-      "sha": "9800b92c754a68f00845b221f31c038940f1e92e"
+      "sha": "07ba75ed13d3b2e7fbb26c9ae184c457374de4af"
     },
     "lossless-cut": {
       "repo": "https://github.com/mifi/lossless-cut.git",
       "branch": "master",
       "role": "Zero-reencode keyframe trim, merge & stream extraction patterns",
-      "sha": "a30b05393768002f52a14b02fa8da374471c25a0"
+      "sha": "2612072bef68403d308be75b9941d4cada5edaab"
     },
     "openscreen": {
       "repo": "https://github.com/siddharthvaddem/openscreen.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "2e0dcd1e934fce02a02fe5a5c02e393d2644ec7c"
+      "sha": "9c2ec951acedde5747cc966b258a0c593a23c286"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
