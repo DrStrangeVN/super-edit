@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:24:51.792Z",
+  "updatedAt": "2026-12-07T01:38:01.496Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "1d679c922b4148d989c2da5b2c378bdcaf347dcb",
-      "commitDate": "2026-12-05T13:25:19-05:00",
+      "sha": "a1add51acef8d0f4f87741f784806e2aa883bd64",
+      "commitDate": "2026-12-06T20:11:05-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "7d7c17b031631308c8a0aaefbd5b3e3211b62930",
-      "commitDate": "2026-12-05T21:38:55Z",
+      "sha": "f282621d55f25e8ded02afb369e7b996918b6854",
+      "commitDate": "2026-12-07T01:13:43Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "9297050f12b9b95daa51dfcb2bfd81121960e9ba"
+      "sha": "5c6db557052713ef625db7cbed880d266441dae7"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "8a32db1fcfdb6d0680275a7ec79f266d8ffef1a1"
+      "sha": "7790b60843383fd9029c9df85abf6e356928c429"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
@@ -220,7 +220,7 @@
       "repo": "https://github.com/YKLovePython/halfsize.git",
       "branch": "main",
       "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
-      "sha": "3f8de0f7e95e3d2878adf417eef3cacb559393bf"
+      "sha": "9800b92c754a68f00845b221f31c038940f1e92e"
     },
     "lossless-cut": {
       "repo": "https://github.com/mifi/lossless-cut.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "2d7b74b256a22757c892f763414a7b2d6c645d06"
+      "sha": "2e0dcd1e934fce02a02fe5a5c02e393d2644ec7c"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
