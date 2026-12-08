@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:37:10.236Z",
+  "updatedAt": "2026-12-08T18:17:43.914Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "9b027459deaee13d62a250ffbfc531e438b35dfb",
-      "commitDate": "2026-12-07T17:15:20-05:00",
+      "sha": "b60a952bcaec36701732057e80083236816121e3",
+      "commitDate": "2026-12-08T01:04:53-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d68511a6d90553ca4293a3a3bd1bff4f8cc89f13",
-      "commitDate": "2026-12-06T17:44:34+05:30",
+      "sha": "4b8570074cc90f46316016120f11b6cf2d157944",
+      "commitDate": "2026-12-08T20:24:56+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -148,13 +148,13 @@
       "repo": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator.git",
       "branch": "main",
       "role": "Long-form 16:9 highlight scoring & face-tracked 9:16 crop pipeline",
-      "sha": "8f107d9b84f9d856e3a8c2951d01bc34f7f6ab1b"
+      "sha": "0a34d0ef9a9fd9d022b38e4690d92e297f689ee6"
     },
     "Cap": {
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "6a19061acefed9d47fd841771f2f97fa380a3573"
+      "sha": "6951c79a83b5fda5ae1368eb89781cc6990b83c4"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "2a83e2887a626a42e5f0d4b88e5ab8302da8d19b"
+      "sha": "4fb21a1d8cf65776a24a2c22b63047bc4c686b1d"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "907c099e4a362d2a3d3b97bdcc6e4f211b90565d"
+      "sha": "145a50c3126003096f3641fd675edd1d249c715d"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
