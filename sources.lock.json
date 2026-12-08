@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T18:48:59.664Z",
+  "updatedAt": "2026-12-08T01:37:10.236Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "a1add51acef8d0f4f87741f784806e2aa883bd64",
-      "commitDate": "2026-12-06T20:11:05-05:00",
+      "sha": "9b027459deaee13d62a250ffbfc531e438b35dfb",
+      "commitDate": "2026-12-07T17:15:20-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d6142c9052ea2f2e2cab1400def1ca0ee8cd5db1",
-      "commitDate": "2026-12-05T17:50:10-05:00",
+      "sha": "828858994c434939b08d5c5d45745b516176cd55",
+      "commitDate": "2026-12-07T18:07:12-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "9ddc7e564056b9085d9cc4fdf9a83c613fde677f",
-      "commitDate": "2026-12-07T12:34:58+02:00",
+      "sha": "7d44ff72229bbcdefbc2b6d52470f72a0946ba12",
+      "commitDate": "2026-12-08T03:26:31+02:00",
       "fileCount": 99
     },
     "video-editor-skills": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "60c47979bc5b89f15262eef503a048440ab6ab00"
+      "sha": "6a19061acefed9d47fd841771f2f97fa380a3573"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -214,7 +214,7 @@
       "repo": "https://github.com/slhck/ffmpeg-normalize.git",
       "branch": "master",
       "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
-      "sha": "62f7ff81dac40b553a04b853cc2a9e1f2343efd6"
+      "sha": "60088c3c6293505a3fef5970a0e0ee8015c991bc"
     },
     "halfsize": {
       "repo": "https://github.com/YKLovePython/halfsize.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "9c2ec951acedde5747cc966b258a0c593a23c286"
+      "sha": "907c099e4a362d2a3d3b97bdcc6e4f211b90565d"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
