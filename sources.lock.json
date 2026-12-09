@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T01:36:43.278Z",
+  "updatedAt": "2026-12-09T20:15:08.914Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "828858994c434939b08d5c5d45745b516176cd55",
-      "commitDate": "2026-12-07T18:07:12-05:00",
+      "sha": "7a77c354ca3322f14d61c93af99cda7ac24f1448",
+      "commitDate": "2026-12-09T11:57:18-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "27f29e112efa49a9c6325d5151082df6194aeae0",
-      "commitDate": "2026-12-07T02:52:08-08:00",
+      "sha": "be71423bc0375338b6a12ba6db8eaf00db9f0eda",
+      "commitDate": "2026-12-09T03:42:21-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "ad33e2891967a7b3814675538e2e251e9a9c6e27",
-      "commitDate": "2026-12-06T15:45:25+01:00",
+      "sha": "71f5db8f28caa07ebae591d76cc08240cf8b5cf0",
+      "commitDate": "2026-12-09T19:55:00+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "6951c79a83b5fda5ae1368eb89781cc6990b83c4"
+      "sha": "1b89588d682b88610aa8cc0055f41ca6ce0f2f41"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -172,7 +172,7 @@
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
       "branch": "main",
       "role": "Interchange adapter for Premiere XML, FCPXML, Resolve & EDL timelines",
-      "sha": "802d79bf2d924c846d37e131fca35e8b2d0b270e"
+      "sha": "f09c2481a62f28a54056f27fd28443a3fdfe445b"
     },
     "PySceneDetect": {
       "repo": "https://github.com/Breakthrough/PySceneDetect.git",
@@ -220,13 +220,13 @@
       "repo": "https://github.com/YKLovePython/halfsize.git",
       "branch": "main",
       "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
-      "sha": "07ba75ed13d3b2e7fbb26c9ae184c457374de4af"
+      "sha": "1f94b7d57bcce5907c465a5cda34a7289ea1a754"
     },
     "lossless-cut": {
       "repo": "https://github.com/mifi/lossless-cut.git",
       "branch": "master",
       "role": "Zero-reencode keyframe trim, merge & stream extraction patterns",
-      "sha": "2612072bef68403d308be75b9941d4cada5edaab"
+      "sha": "717376cfb3ba172e87a687ee8a29b2f3bd5cca4c"
     },
     "openscreen": {
       "repo": "https://github.com/siddharthvaddem/openscreen.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "145a50c3126003096f3641fd675edd1d249c715d"
+      "sha": "f019412d3dd1a2a86b5a3847051f1da092f6a507"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
