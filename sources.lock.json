@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:15:08.914Z",
+  "updatedAt": "2026-12-10T22:10:39.946Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ceec8084f651f4b5b7a8b3b302dd6d0da1cd0a2d",
-      "commitDate": "2026-10-25T01:03:10-05:00",
+      "sha": "2313f04f5ad46682358fda7a92899e33f2184f2b",
+      "commitDate": "2026-12-09T22:15:38-08:00",
       "fileCount": 79
     },
     "fablecut": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "4b8570074cc90f46316016120f11b6cf2d157944",
-      "commitDate": "2026-12-08T20:24:56+05:30",
+      "sha": "ffc786baed2562b4b32102d636d37e823e4496be",
+      "commitDate": "2026-12-10T15:17:41+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "7a77c354ca3322f14d61c93af99cda7ac24f1448",
-      "commitDate": "2026-12-09T11:57:18-05:00",
+      "sha": "bd42dbda4fefbde5aa261891c6984941f9cfed37",
+      "commitDate": "2026-12-10T12:46:22-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "f282621d55f25e8ded02afb369e7b996918b6854",
-      "commitDate": "2026-12-07T01:13:43Z",
+      "sha": "b94e605d6ed5deb0d89113c92dad1248013f6793",
+      "commitDate": "2026-12-10T18:16:58Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "be71423bc0375338b6a12ba6db8eaf00db9f0eda",
-      "commitDate": "2026-12-09T03:42:21-08:00",
+      "sha": "5074aaf704e375e4c845b9e6d622b6db07839536",
+      "commitDate": "2026-12-10T12:15:27-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "71f5db8f28caa07ebae591d76cc08240cf8b5cf0",
-      "commitDate": "2026-12-09T19:55:00+01:00",
+      "sha": "8779f2e6dd15e7ded49e63a41e964977025a3cd8",
+      "commitDate": "2026-12-10T22:55:49+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f358b82bb341e01ceb37f02696337eb7f3007e35",
-      "commitDate": "2026-12-08T00:04:43+08:00",
+      "sha": "22bad439dde080843449a1945cab4f418e95d447",
+      "commitDate": "2026-12-10T21:56:17+08:00",
       "fileCount": 62
     },
     "seecut": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "1b89588d682b88610aa8cc0055f41ca6ce0f2f41"
+      "sha": "e0eb62df02bb07dc79df717c82530e25f23a8d3d"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -184,7 +184,7 @@
       "repo": "https://github.com/sun-guannan/VectCutAPI.git",
       "branch": "main",
       "role": "HTTP/MCP API for generating multi-track CapCut / JianYing projects",
-      "sha": "32f5c801538cd92336254606385fb5ea3f5c1c97"
+      "sha": "7a4997460dd28ac98e4f0508b98eca8206b0133b"
     },
     "VideoCaptioner": {
       "repo": "https://github.com/WEIFENG2333/VideoCaptioner.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "f019412d3dd1a2a86b5a3847051f1da092f6a507"
+      "sha": "aaad0daef708248e8f3a126cb2c21c0947d7a01c"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
