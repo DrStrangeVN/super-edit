@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:38:26.487Z",
+  "updatedAt": "2026-12-11T23:02:19.895Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "5074aaf704e375e4c845b9e6d622b6db07839536",
-      "commitDate": "2026-12-10T12:15:27-08:00",
+      "sha": "7afbdb2c18977480b137aa97f1d00e6d5b3fda76",
+      "commitDate": "2026-12-11T14:56:20-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "22bad439dde080843449a1945cab4f418e95d447",
-      "commitDate": "2026-12-10T21:56:17+08:00",
+      "sha": "75de055df2b056416f42407e13b745a7fd3238df",
+      "commitDate": "2026-12-11T13:53:15+08:00",
       "fileCount": 62
     },
     "seecut": {
@@ -148,13 +148,13 @@
       "repo": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator.git",
       "branch": "main",
       "role": "Long-form 16:9 highlight scoring & face-tracked 9:16 crop pipeline",
-      "sha": "0a34d0ef9a9fd9d022b38e4690d92e297f689ee6"
+      "sha": "948a6bee0190d5bf7360263668530bfc3534b9ec"
     },
     "Cap": {
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "e0eb62df02bb07dc79df717c82530e25f23a8d3d"
+      "sha": "09d5f4e3b7eeb8bae0a73273d7aa94a655344c0c"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -220,7 +220,7 @@
       "repo": "https://github.com/YKLovePython/halfsize.git",
       "branch": "main",
       "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
-      "sha": "1f94b7d57bcce5907c465a5cda34a7289ea1a754"
+      "sha": "ad89e7cae7b0c1af7ae936673ba822da0eab4e7e"
     },
     "lossless-cut": {
       "repo": "https://github.com/mifi/lossless-cut.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "aaad0daef708248e8f3a126cb2c21c0947d7a01c"
+      "sha": "9e1e556406e8967c3c806e7ac571b603357d8397"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
