@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:38:23.876Z",
+  "updatedAt": "2026-12-12T21:47:59.437Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ffc786baed2562b4b32102d636d37e823e4496be",
-      "commitDate": "2026-12-10T15:17:41+05:30",
+      "sha": "08cf1e61339713739f6545dc9048f1dac4aa8c14",
+      "commitDate": "2026-12-12T16:01:27+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "b94e605d6ed5deb0d89113c92dad1248013f6793",
-      "commitDate": "2026-12-10T18:16:58Z",
+      "sha": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
+      "commitDate": "2026-12-12T12:51:21Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "e37c157bd1b61436fa65117e0c720ba0fe8d73cb",
-      "commitDate": "2026-12-11T17:17:00-08:00",
+      "sha": "d9fa166bf677f6e29ede45be929c493094c7580e",
+      "commitDate": "2026-12-12T13:20:29-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "d4e17ef1597520afa69b5f93b9a54dc5841599cd"
+      "sha": "7a3df7b39094dce01fe170ceb883ea61ce4e97ac"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "9e1e556406e8967c3c806e7ac571b603357d8397"
+      "sha": "a08ce93e4aed38ba4dc6e5901beb9a3f0b0a2d6b"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
