@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T23:02:19.895Z",
+  "updatedAt": "2026-12-12T01:38:23.876Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "7afbdb2c18977480b137aa97f1d00e6d5b3fda76",
-      "commitDate": "2026-12-11T14:56:20-08:00",
+      "sha": "e37c157bd1b61436fa65117e0c720ba0fe8d73cb",
+      "commitDate": "2026-12-11T17:17:00-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -88,8 +88,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "8c04b7f0e4644100b0c722ee25254704ae9f880c",
-      "commitDate": "2026-11-25T18:34:33-07:00",
+      "sha": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+      "commitDate": "2026-12-11T16:22:49-07:00",
       "fileCount": 1
     },
     "openshorts": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "09d5f4e3b7eeb8bae0a73273d7aa94a655344c0c"
+      "sha": "d4e17ef1597520afa69b5f93b9a54dc5841599cd"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
