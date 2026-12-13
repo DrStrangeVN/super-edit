@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T01:38:07.245Z",
+  "updatedAt": "2026-12-13T21:04:56.909Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "9974393021e05bc7c13f61dd2f6b45ab7eac3a2d",
-      "commitDate": "2026-12-08T16:13:53-05:00",
+      "sha": "75c3f39b5b74742d136e99f588593bf5270d4962",
+      "commitDate": "2026-12-13T14:48:20-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "75de055df2b056416f42407e13b745a7fd3238df",
-      "commitDate": "2026-12-11T13:53:15+08:00",
+      "sha": "3bedf938fa23e3cbaa62791accc55853d61dbf7e",
+      "commitDate": "2026-12-13T18:19:49+08:00",
       "fileCount": 62
     },
     "seecut": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "c10445ad6dc4aa75930a2042cadc6bb5295c9d96"
+      "sha": "768932825775d401aa895764b72deb9a597520db"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "a08ce93e4aed38ba4dc6e5901beb9a3f0b0a2d6b"
+      "sha": "005583200053c5f8bce02b9307c4cd2139cd91aa"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
