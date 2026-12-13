@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T21:47:59.437Z",
+  "updatedAt": "2026-12-13T01:38:07.245Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "7d44ff72229bbcdefbc2b6d52470f72a0946ba12",
-      "commitDate": "2026-12-08T03:26:31+02:00",
+      "sha": "501b38e12119852efd52f7b66c2bb457f4bffe57",
+      "commitDate": "2026-12-13T00:42:39+02:00",
       "fileCount": 99
     },
     "video-editor-skills": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "7a3df7b39094dce01fe170ceb883ea61ce4e97ac"
+      "sha": "c10445ad6dc4aa75930a2042cadc6bb5295c9d96"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
