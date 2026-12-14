@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:04:56.909Z",
+  "updatedAt": "2026-12-14T01:37:14.457Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "75c3f39b5b74742d136e99f588593bf5270d4962",
-      "commitDate": "2026-12-13T14:48:20-05:00",
+      "sha": "7f5646c63548b1eefd3fbc6d7b0cf6fd58e6ca0d",
+      "commitDate": "2026-12-13T17:45:51-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "8779f2e6dd15e7ded49e63a41e964977025a3cd8",
-      "commitDate": "2026-12-10T22:55:49+01:00",
+      "sha": "d3780dee25ce9364e60c2364f59af45740c2ad20",
+      "commitDate": "2026-12-14T02:18:52+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
