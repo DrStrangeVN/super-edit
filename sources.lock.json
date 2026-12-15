@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:37:14.457Z",
+  "updatedAt": "2026-12-15T00:58:46.681Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "7f5646c63548b1eefd3fbc6d7b0cf6fd58e6ca0d",
-      "commitDate": "2026-12-13T17:45:51-05:00",
+      "sha": "b62d9ef124d1adfd17311b280301a61734b99feb",
+      "commitDate": "2026-12-14T11:33:08-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e610d3caba307992c2ab2d6e2bb48a27ac65fb26",
-      "commitDate": "2026-12-10T18:08:46-05:00",
+      "sha": "978d9f58cb88b7498ebe2968367b69485fd871f1",
+      "commitDate": "2026-12-14T08:44:10-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d3780dee25ce9364e60c2364f59af45740c2ad20",
-      "commitDate": "2026-12-14T02:18:52+01:00",
+      "sha": "d8bb1665cc87458fa06748f24f3ea9a561c5472e",
+      "commitDate": "2026-12-14T12:48:02+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "768932825775d401aa895764b72deb9a597520db"
+      "sha": "6dda0f6e37ef664094d0d79c7ed156a3d9dabd85"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,13 +166,13 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "4fb21a1d8cf65776a24a2c22b63047bc4c686b1d"
+      "sha": "a52824bfffa285eccb1a7e5be784d587a40cce77"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
       "branch": "main",
       "role": "Interchange adapter for Premiere XML, FCPXML, Resolve & EDL timelines",
-      "sha": "f09c2481a62f28a54056f27fd28443a3fdfe445b"
+      "sha": "11fdd911576acefed6389cd72db0a6a8ca99f9a9"
     },
     "PySceneDetect": {
       "repo": "https://github.com/Breakthrough/PySceneDetect.git",
@@ -226,7 +226,7 @@
       "repo": "https://github.com/mifi/lossless-cut.git",
       "branch": "master",
       "role": "Zero-reencode keyframe trim, merge & stream extraction patterns",
-      "sha": "717376cfb3ba172e87a687ee8a29b2f3bd5cca4c"
+      "sha": "320addfa7c758f8d8d42e55d4f34d6f6d645f7be"
     },
     "openscreen": {
       "repo": "https://github.com/siddharthvaddem/openscreen.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "005583200053c5f8bce02b9307c4cd2139cd91aa"
+      "sha": "cb66575774a9b24b052e732f83b8a2a79ce81637"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
