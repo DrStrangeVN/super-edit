@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:02:09.538Z",
+  "updatedAt": "2026-12-16T16:52:31.956Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "ab926cd3fcdbfd83e6f52e276f8e8ff03cf9153c"
+      "sha": "056c1d7cd523cb13791ed859fffc2f2b3dfbb31a"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -196,7 +196,7 @@
       "repo": "https://github.com/Huanshere/VideoLingo.git",
       "branch": "main",
       "role": "WhisperX word-level subtitles, Netflix splitting & multi-language AI dubbing",
-      "sha": "d2d5a046d97526ae4950294cc5663ad520b22f52"
+      "sha": "d01991da496b572b69602d11c4aa5b5497613fb0"
     },
     "demucs": {
       "repo": "https://github.com/facebookresearch/demucs.git",
@@ -226,7 +226,7 @@
       "repo": "https://github.com/mifi/lossless-cut.git",
       "branch": "master",
       "role": "Zero-reencode keyframe trim, merge & stream extraction patterns",
-      "sha": "320addfa7c758f8d8d42e55d4f34d6f6d645f7be"
+      "sha": "89a3d70d40ef6deaae8b7e72c283917b2289374e"
     },
     "openscreen": {
       "repo": "https://github.com/siddharthvaddem/openscreen.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "4f7f4b355e5d9068d0be726587ad8c40b53c5db4"
+      "sha": "3d13498c77c0a2ae342dcd282331b772ef718ac4"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
