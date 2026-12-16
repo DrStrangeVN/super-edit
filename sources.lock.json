@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:58:46.681Z",
+  "updatedAt": "2026-12-16T02:02:09.538Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "b62d9ef124d1adfd17311b280301a61734b99feb",
-      "commitDate": "2026-12-14T11:33:08-05:00",
+      "sha": "988078a1d0f1cb37eac89f05feb22c43755c1a68",
+      "commitDate": "2026-12-15T01:43:52-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d8bb1665cc87458fa06748f24f3ea9a561c5472e",
-      "commitDate": "2026-12-14T12:48:02+01:00",
+      "sha": "47f2518070b25091b29e3ed4948cddfa0c9b6ffb",
+      "commitDate": "2026-12-15T12:13:58+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "6dda0f6e37ef664094d0d79c7ed156a3d9dabd85"
+      "sha": "ab926cd3fcdbfd83e6f52e276f8e8ff03cf9153c"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -172,7 +172,7 @@
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
       "branch": "main",
       "role": "Interchange adapter for Premiere XML, FCPXML, Resolve & EDL timelines",
-      "sha": "11fdd911576acefed6389cd72db0a6a8ca99f9a9"
+      "sha": "fc952d1749909d79824249453f9e65fa505562af"
     },
     "PySceneDetect": {
       "repo": "https://github.com/Breakthrough/PySceneDetect.git",
@@ -214,7 +214,7 @@
       "repo": "https://github.com/slhck/ffmpeg-normalize.git",
       "branch": "master",
       "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
-      "sha": "60088c3c6293505a3fef5970a0e0ee8015c991bc"
+      "sha": "c8e8923340b337c4d0f4b9989d72ab1f8b977b5d"
     },
     "halfsize": {
       "repo": "https://github.com/YKLovePython/halfsize.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "cb66575774a9b24b052e732f83b8a2a79ce81637"
+      "sha": "4f7f4b355e5d9068d0be726587ad8c40b53c5db4"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
