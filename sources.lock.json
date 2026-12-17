@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:52:31.956Z",
+  "updatedAt": "2026-12-17T12:38:32.684Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
-      "commitDate": "2026-12-12T12:51:21Z",
+      "sha": "b9e057ea415c9a902e6abdabcebeac7ca82da85c",
+      "commitDate": "2026-12-17T12:05:18Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "056c1d7cd523cb13791ed859fffc2f2b3dfbb31a"
+      "sha": "5a42c6b731dd1f20daaba3ff60901da2c4a9f683"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -196,7 +196,7 @@
       "repo": "https://github.com/Huanshere/VideoLingo.git",
       "branch": "main",
       "role": "WhisperX word-level subtitles, Netflix splitting & multi-language AI dubbing",
-      "sha": "d01991da496b572b69602d11c4aa5b5497613fb0"
+      "sha": "7c658ff8ba17542325b0d63bfb99e1e24dc9f798"
     },
     "demucs": {
       "repo": "https://github.com/facebookresearch/demucs.git",
@@ -214,7 +214,7 @@
       "repo": "https://github.com/slhck/ffmpeg-normalize.git",
       "branch": "master",
       "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
-      "sha": "c8e8923340b337c4d0f4b9989d72ab1f8b977b5d"
+      "sha": "64d2acced5e72e7c3f65b1f726d39ee466bd23d9"
     },
     "halfsize": {
       "repo": "https://github.com/YKLovePython/halfsize.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "3d13498c77c0a2ae342dcd282331b772ef718ac4"
+      "sha": "47e4a96b5e66a5c23599bd6274d48feeae0d4069"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
