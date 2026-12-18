@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:38:32.684Z",
+  "updatedAt": "2026-12-18T01:40:36.933Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "988078a1d0f1cb37eac89f05feb22c43755c1a68",
-      "commitDate": "2026-12-15T01:43:52-05:00",
+      "sha": "7fcfede0d4a4a068dec5f887ae6ba59366ddb146",
+      "commitDate": "2026-12-17T15:01:10-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "978d9f58cb88b7498ebe2968367b69485fd871f1",
-      "commitDate": "2026-12-14T08:44:10-05:00",
+      "sha": "82ed912c619ef464082fc02f261a924f63828972",
+      "commitDate": "2026-12-17T12:58:25-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "b9e057ea415c9a902e6abdabcebeac7ca82da85c",
-      "commitDate": "2026-12-17T12:05:18Z",
+      "sha": "738ed63beeaa54e8769c7e771afd0d796ee2ab27",
+      "commitDate": "2026-12-17T15:25:59Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "47f2518070b25091b29e3ed4948cddfa0c9b6ffb",
-      "commitDate": "2026-12-15T12:13:58+01:00",
+      "sha": "3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830",
+      "commitDate": "2026-12-18T01:21:38+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "5a42c6b731dd1f20daaba3ff60901da2c4a9f683"
+      "sha": "8b11c2a9ed45febb32e9c44714c814023a5e0846"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "47e4a96b5e66a5c23599bd6274d48feeae0d4069"
+      "sha": "e5530b335bc45315081e3feca908d04a8ffe5509"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
