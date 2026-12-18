@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:40:36.933Z",
+  "updatedAt": "2026-12-18T12:13:49.927Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "7fcfede0d4a4a068dec5f887ae6ba59366ddb146",
-      "commitDate": "2026-12-17T15:01:10-05:00",
+      "sha": "e73eda6614e1e3883a197fd5d8bdc131f439f5f7",
+      "commitDate": "2026-12-17T21:32:22-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "738ed63beeaa54e8769c7e771afd0d796ee2ab27",
-      "commitDate": "2026-12-17T15:25:59Z",
+      "sha": "cd9c68ee7a0195c87a39a3770a85894a907813b5",
+      "commitDate": "2026-12-18T01:57:21Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -148,13 +148,13 @@
       "repo": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator.git",
       "branch": "main",
       "role": "Long-form 16:9 highlight scoring & face-tracked 9:16 crop pipeline",
-      "sha": "948a6bee0190d5bf7360263668530bfc3534b9ec"
+      "sha": "c37c47be524451ce0cb961dcf6d607f15ccf89ff"
     },
     "Cap": {
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "8b11c2a9ed45febb32e9c44714c814023a5e0846"
+      "sha": "3158ad3e0be3221b74ed92bae7a3f131629dd018"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -184,7 +184,7 @@
       "repo": "https://github.com/sun-guannan/VectCutAPI.git",
       "branch": "main",
       "role": "HTTP/MCP API for generating multi-track CapCut / JianYing projects",
-      "sha": "7a4997460dd28ac98e4f0508b98eca8206b0133b"
+      "sha": "e19f9824d13e532de74fecfca329016636b3017a"
     },
     "VideoCaptioner": {
       "repo": "https://github.com/WEIFENG2333/VideoCaptioner.git",
@@ -220,7 +220,7 @@
       "repo": "https://github.com/YKLovePython/halfsize.git",
       "branch": "main",
       "role": "Apple Silicon VideoToolbox perceptual CRF/bitrate shrink",
-      "sha": "ad89e7cae7b0c1af7ae936673ba822da0eab4e7e"
+      "sha": "2c500bbfd6d71f548eb379bc37eec62ae256fd0b"
     },
     "lossless-cut": {
       "repo": "https://github.com/mifi/lossless-cut.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "e5530b335bc45315081e3feca908d04a8ffe5509"
+      "sha": "af20a766f526e000751f4f22370fddcef59c69bd"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
