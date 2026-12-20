@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:39:58.921Z",
+  "updatedAt": "2026-12-20T11:48:03.916Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "77e5a1158f74f7e5f93e638669eb678db9bf8862",
-      "commitDate": "2026-12-19T20:32:23-05:00",
+      "sha": "f20fde81638f476171086337c00d97260b06b55e",
+      "commitDate": "2026-12-19T20:58:39-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -178,7 +178,7 @@
       "repo": "https://github.com/Breakthrough/PySceneDetect.git",
       "branch": "main",
       "role": "Content-aware shot boundary detection & multi-clip scene splitting",
-      "sha": "30337dd07c3ae399def2d685e3bff3c5c26518b8"
+      "sha": "0cf0f111081f9058404db359590bb40f1a1cd79b"
     },
     "VectCutAPI": {
       "repo": "https://github.com/sun-guannan/VectCutAPI.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "d08a7a23137c5e59e92fe06a279950cfad3912b3"
+      "sha": "8dc06954176b60f3cb1c4f24b90772ff0357c7fd"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
