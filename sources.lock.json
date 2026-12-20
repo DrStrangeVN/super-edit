@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:40:55.851Z",
+  "updatedAt": "2026-12-20T01:39:58.921Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "0844058681b6459e37e1960682f7d141f248de9e",
-      "commitDate": "2026-12-19T02:18:03-05:00",
+      "sha": "c2a1c6216f7b5863e14334d9d8e21ce7410e501a",
+      "commitDate": "2026-12-19T15:59:35-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "82ed912c619ef464082fc02f261a924f63828972",
-      "commitDate": "2026-12-17T12:58:25-05:00",
+      "sha": "77e5a1158f74f7e5f93e638669eb678db9bf8862",
+      "commitDate": "2026-12-19T20:32:23-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "5d393606f424cab70e7591fac494b26305f8cd51",
-      "commitDate": "2026-12-19T08:01:27Z",
+      "sha": "69925be3fd4041630b760909738442b5b3cdc516",
+      "commitDate": "2026-12-19T14:31:01Z",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830",
-      "commitDate": "2026-12-18T01:21:38+01:00",
+      "sha": "96cc5ed8c652fd415ee3158818e1a8cfc82cf64d",
+      "commitDate": "2026-12-20T01:55:28+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
