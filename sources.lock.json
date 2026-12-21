@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:48:03.916Z",
+  "updatedAt": "2026-12-21T01:38:48.092Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "08cf1e61339713739f6545dc9048f1dac4aa8c14",
-      "commitDate": "2026-12-12T16:01:27+05:30",
+      "sha": "5def49458ce76a664c2077ccaa5154c64f30f902",
+      "commitDate": "2026-12-20T18:08:29+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "e288c002913dc8db4bffe957c843779d295a6d81"
+      "sha": "992c850f8dfd15cd28855019c95cefead19e5d52"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "a52824bfffa285eccb1a7e5be784d587a40cce77"
+      "sha": "98dc2c64d737c6d6463c9d5421145c8fce0daad1"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "8dc06954176b60f3cb1c4f24b90772ff0357c7fd"
+      "sha": "02f20dc70299b41b946b099c6324d42672d14ddc"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
