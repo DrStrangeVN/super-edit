@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:38:48.092Z",
+  "updatedAt": "2026-12-21T14:36:07.656Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -166,7 +166,7 @@
       "repo": "https://github.com/modelscope/FunClip.git",
       "branch": "main",
       "role": "ASR transcript-based clip extraction & highlight cutting",
-      "sha": "98dc2c64d737c6d6463c9d5421145c8fce0daad1"
+      "sha": "8079970de3b951fab0219e6eaf9666aa1418c83a"
     },
     "OpenTimelineIO": {
       "repo": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
