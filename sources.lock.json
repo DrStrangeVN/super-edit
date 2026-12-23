@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:42:32.387Z",
+  "updatedAt": "2026-12-23T13:32:08.789Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "8f4e1655fd99a095e969d1be16caeefe9e90a5aa",
-      "commitDate": "2026-12-22T00:48:01-05:00",
+      "sha": "bea88b27e1408c196db0752a461e7fc57f4c0ead",
+      "commitDate": "2026-12-23T04:02:06-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -48,8 +48,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f20fde81638f476171086337c00d97260b06b55e",
-      "commitDate": "2026-12-19T20:58:39-05:00",
+      "sha": "b071a2a2a4649f507bdbd3a824be6f829b98c419",
+      "commitDate": "2026-12-23T02:02:23-05:00",
       "fileCount": 8
     },
     "ffmpeg-skill": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "96cc5ed8c652fd415ee3158818e1a8cfc82cf64d",
-      "commitDate": "2026-12-20T01:55:28+01:00",
+      "sha": "5692dfe5653fa0e0e35267ac898ba99b6a045667",
+      "commitDate": "2026-12-23T01:15:24+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "fce92ea480bd4975548b504de373e94167b73841"
+      "sha": "647184ad3af0d5b72654919869c59cfb705c961d"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -178,7 +178,7 @@
       "repo": "https://github.com/Breakthrough/PySceneDetect.git",
       "branch": "main",
       "role": "Content-aware shot boundary detection & multi-clip scene splitting",
-      "sha": "0cf0f111081f9058404db359590bb40f1a1cd79b"
+      "sha": "889a6e7e1128b263186bad2ca2a0b78c7d6c672e"
     },
     "VectCutAPI": {
       "repo": "https://github.com/sun-guannan/VectCutAPI.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "74e4b17b2ca0f81b2810fba55d126322d9151cc0"
+      "sha": "df77b24898c8c265887fa309f07fd8f76dc695ef"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
