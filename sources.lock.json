@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:32:08.789Z",
+  "updatedAt": "2026-12-24T02:34:51.634Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "5692dfe5653fa0e0e35267ac898ba99b6a045667",
-      "commitDate": "2026-12-23T01:15:24+01:00",
+      "sha": "dd8d48a04c374d4451415cd4607b3e632e237e9e",
+      "commitDate": "2026-12-23T23:28:10+01:00",
       "fileCount": 4
     },
     "orkas-videostudio": {
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "df77b24898c8c265887fa309f07fd8f76dc695ef"
+      "sha": "e8ebbc0370df08167a3110c7b4a9670e7d2c0948"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
