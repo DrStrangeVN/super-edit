@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T01:38:00.589Z",
+  "updatedAt": "2026-12-25T13:19:23.493Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "bea88b27e1408c196db0752a461e7fc57f4c0ead",
-      "commitDate": "2026-12-23T04:02:06-05:00",
+      "sha": "7583341dc7d3947d613eb41f9544fe3bb7755c47",
+      "commitDate": "2026-12-25T02:47:34-05:00",
       "fileCount": 6
     },
     "cutcli-cookbook": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "5def49458ce76a664c2077ccaa5154c64f30f902",
-      "commitDate": "2026-12-20T18:08:29+05:30",
+      "sha": "4e6b32ad62b5199755b2213d1ec83acc30b4ba92",
+      "commitDate": "2026-12-25T16:33:46+05:30",
       "fileCount": 5
     },
     "fcp-mcp-server": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "415c11326edf415882b7411027ae427e2ba7f232",
-      "commitDate": "2026-12-25T01:22:36+08:00",
+      "sha": "e643d7d1128f333f0898e730a72e788b97362f8b",
+      "commitDate": "2026-12-25T17:23:02+08:00",
       "fileCount": 64
     },
     "seecut": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "7f32a4d60b7391cb55cb66c911ea941b9d053128"
+      "sha": "92d9bc8f86e9db851572d13acb67f45a89c15549"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -214,7 +214,7 @@
       "repo": "https://github.com/slhck/ffmpeg-normalize.git",
       "branch": "master",
       "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
-      "sha": "f4bdef22d59a5909d40295c6315d6d299c19e3b0"
+      "sha": "80331756b35ac0aef33526a44ad17c5a37c12e13"
     },
     "halfsize": {
       "repo": "https://github.com/YKLovePython/halfsize.git",
