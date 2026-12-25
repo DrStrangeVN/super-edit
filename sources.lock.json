@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:29:56.522Z",
+  "updatedAt": "2026-12-25T01:38:00.589Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6",
-      "commitDate": "2026-12-22T08:33:26Z",
+      "sha": "1613a319640d3c7795ead88772e50317bb980723",
+      "commitDate": "2026-12-24T23:30:34+09:00",
       "fileCount": 14
     },
     "herk-edit-kit": {
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "d9fa166bf677f6e29ede45be929c493094c7580e",
-      "commitDate": "2026-12-12T13:20:29-08:00",
+      "sha": "2622501d8075b8659d239e594bd233ccfc01ff56",
+      "commitDate": "2026-12-24T10:54:07-08:00",
       "fileCount": 11
     },
     "oh-my-cassette": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "284d3b25986535f01c6786a1709d3a8d5c2449d1",
-      "commitDate": "2026-12-24T14:43:40+08:00",
+      "sha": "415c11326edf415882b7411027ae427e2ba7f232",
+      "commitDate": "2026-12-25T01:22:36+08:00",
       "fileCount": 64
     },
     "seecut": {
@@ -154,7 +154,7 @@
       "repo": "https://github.com/CapSoftware/Cap.git",
       "branch": "main",
       "role": "Open-source studio screen recorder & instant share/edit architecture",
-      "sha": "544f49b2ac2d09cda19303ac737ef70f43d65095"
+      "sha": "7f32a4d60b7391cb55cb66c911ea941b9d053128"
     },
     "DeepFilterNet": {
       "repo": "https://github.com/Rikorose/DeepFilterNet.git",
@@ -214,7 +214,7 @@
       "repo": "https://github.com/slhck/ffmpeg-normalize.git",
       "branch": "master",
       "role": "Two-pass EBU R128 loudness normalization (-14/-16 LUFS)",
-      "sha": "c025d1bb9874ff8a439c37e84d9e8283f291ee2c"
+      "sha": "f4bdef22d59a5909d40295c6315d6d299c19e3b0"
     },
     "halfsize": {
       "repo": "https://github.com/YKLovePython/halfsize.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/jianchang512/pyvideotrans.git",
       "branch": "main",
       "role": "End-to-end video translation, subtitle embedding & voice cloning dubbing",
-      "sha": "2b2860c150d0a67d132b37cec57d91cd9502cdbb"
+      "sha": "89f5ba6b8a5b4ee8e43108e4ac482ae519268ec1"
     },
     "sonic-match-mcp": {
       "repo": "https://github.com/js713-lab/sonic-match-mcp.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/m-bain/whisperX.git",
       "branch": "main",
       "role": "Forced word-level timestamp alignment & speaker diarization",
-      "sha": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365"
+      "sha": "46a4714dd56f39ff83c037dd63680abfcd287178"
     }
   }
 }
